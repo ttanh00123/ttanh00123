@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ttanh00123
-- 👀 I’m interested in DS/AI
-- 🌱 I’m currently learning tensorflow and LLMs
+- 👀 I’m interested in DS/AI and Rust
+- 🌱 I’m currently learning firmware programming, tensorflow and LLMs
 - 📫 How to reach me discord: ttanh00123
 
 <!---
